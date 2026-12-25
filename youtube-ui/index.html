@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube UI Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="header-left">
+      <button class="icon-btn menu-btn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <img src="images/logo.svg" alt="YouTube logo" class="logo">
+    </div>
+
+    <div class="header-center">
+      <form class="search-bar" role="search">
+        <input type="text" placeholder="Search" aria-label="Search">
+        <button type="submit" class="search-btn">🔍</button>
+      </form>
+    </div>
+
+    <div class="header-right">
+      <span class="icon-btn" title="Create">＋</span>
+      <span class="icon-btn" title="Notifications">🔔</span>
+      <div class="profile-icon" title="Your Account">U</div>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <!-- ===== Sidebar ===== -->
+    <nav class="sidebar">
+      <ul>
+        <li class="active">
+          <span class="nav-icon">🏠</span>
+          <span class="nav-text">Home</span>
+        </li>
+        <li>
+          <span class="nav-icon">⚡</span>
+          <span class="nav-text">Shorts</span>
+        </li>
+        <li>
+          <span class="nav-icon">📺</span>
+          <span class="nav-text">Subscriptions</span>
+        </li>
+        <li>
+          <span class="nav-icon">📚</span>
+          <span class="nav-text">Library</span>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- ===== Main Content: Video Grid ===== -->
+    <main class="content">
+      <section class="video-grid">
+
+        <article class="video-card">
+          <img src="images/thumb1.svg" alt="Travel Vlog thumbnail" class="thumbnail">
+          <div class="video-info">
+            <div class="channel-avatar">T</div>
+            <div class="video-text">
+              <h3 class="video-title">Exploring Hidden Beaches Around the World</h3>
+              <p class="channel-name">Travel With Me</p>
+              <p class="video-meta">1.2M views &bull; 3 days ago</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <img src="images/thumb2.svg" alt="Coding Tips thumbnail" class="thumbnail">
+          <div class="video-info">
+            <div class="channel-avatar">C</div>
+            <div class="video-text">
+              <h3 class="video-title">10 CSS Tricks Every Developer Should Know</h3>
+              <p class="channel-name">Code Academy</p>
+              <p class="video-meta">845K views &bull; 1 week ago</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <img src="images/thumb3.svg" alt="Music Mix thumbnail" class="thumbnail">
+          <div class="video-info">
+            <div class="channel-avatar">M</div>
+            <div class="video-text">
+              <h3 class="video-title">Lofi Beats to Study and Relax To</h3>
+              <p class="channel-name">Chill Vibes</p>
+              <p class="video-meta">3.4M views &bull; 2 months ago</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <img src="images/thumb4.svg" alt="Nature Walk thumbnail" class="thumbnail">
+          <div class="video-info">
+            <div class="channel-avatar">N</div>
+            <div class="video-text">
+              <h3 class="video-title">Morning Walk Through a Quiet Forest</h3>
+              <p class="channel-name">Nature Escape</p>
+              <p class="video-meta">210K views &bull; 5 days ago</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <img src="images/thumb5.svg" alt="Tech Review thumbnail" class="thumbnail">
+          <div class="video-info">
+            <div class="channel-avatar">R</div>
+            <div class="video-text">
+              <h3 class="video-title">Is This the Best Laptop of the Year?</h3>
+              <p class="channel-name">Tech Reviewed</p>
+              <p class="video-meta">612K views &bull; 4 days ago</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <img src="images/thumb6.svg" alt="Cooking Show thumbnail" class="thumbnail">
+          <div class="video-info">
+            <div class="channel-avatar">K</div>
+            <div class="video-text">
+              <h3 class="video-title">Easy 20-Minute Dinner Recipes</h3>
+              <p class="channel-name">Kitchen Stories</p>
+              <p class="video-meta">1.8M views &bull; 6 days ago</p>
+            </div>
+          </div>
+        </article>
+
+      </section>
+    </main>
+
+  </div>
+
+</body>
+</html>

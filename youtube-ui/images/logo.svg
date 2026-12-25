@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="28" viewBox="0 0 120 28">
+  <rect x="0" y="2" width="36" height="24" rx="7" fill="#FF0000"/>
+  <polygon points="15,8 15,20 27,14" fill="#FFFFFF"/>
+  <text x="42" y="20" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0F0F0F">YouTube</text>
+</svg>
